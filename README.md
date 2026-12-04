@@ -1,6 +1,6 @@
 # Elvena - Portfolio and Prices
 
-Portfolio, price list, and Live2D page.
+Portfolio, price list, Live2D page, and commission tracker.
 
-- `index.html`: the page (edit text, prices, and links here)
+- `index.html`: the page (edit text, prices, links, and the tracker here)
 - `images/`: all artwork, banner, and avatar
