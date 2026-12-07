@@ -252,7 +252,7 @@ html{scrollbar-gutter:stable}
 .lb-close{top:calc(14px + env(safe-area-inset-top,0px));right:14px;margin-top:0;font-size:28px}
 .lb-fig{max-width:min(calc(100vw - 180px),1000px)}
 @media (max-width:640px){.lb-prev,.lb-next{top:auto;bottom:calc(24px + env(safe-area-inset-bottom,0px));margin-top:0}.lb-prev{left:calc(50% - 60px)}.lb-next{right:calc(50% - 60px)}.lb-fig{max-width:94vw}}
-#lb{--stage:min(calc(100vw - 150px),640px)}
+#lb{--stage:min(calc(100vw - 150px),760px)}
 .lb-fig{width:var(--stage);max-width:none}
 #lb .lb-fig img{max-width:100%}
 .lb-btn{width:46px;height:46px;margin-top:-23px;padding:0;border-radius:50%;background:rgba(255,255,255,.22);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
@@ -312,6 +312,11 @@ body{padding-top:calc(70px + env(safe-area-inset-top,0px))}
 @keyframes twk{0%,100%{transform:scale(.4) rotate(0);opacity:.35}50%{transform:scale(1.1) rotate(35deg);opacity:1}}
 @media (max-width:620px){.vg .who::before{left:calc(50% + 74px)}.vg .who::after{left:calc(50% - 92px)}}
 @media (prefers-reduced-motion:reduce){.vg .avatar,.vg .who::before,.vg .who::after{animation:none!important}}
+#lb video{max-width:100%;max-height:76vh;border:3px solid #fffdff;border-radius:14px;background:#000;animation:zoomIn .3s cubic-bezier(.2,.8,.2,1)}
+#lb video[hidden]{display:none}
+.pic.has{position:relative}
+.playbadge{position:absolute;right:10px;bottom:10px;display:flex;align-items:center;gap:6px;background:rgba(255,253,255,.92);color:#5a4fa8;border:2px solid #5a4fa8;border-radius:999px;padding:4px 12px 4px 8px;font:800 13px "Bricolage Grotesque",sans-serif;box-shadow:2px 2px 0 #c9d3ff}
+.playbadge svg{width:16px;height:16px;flex:none}
 </style>
 </head>
 <body>
@@ -391,24 +396,31 @@ body{padding-top:calc(70px + env(safe-area-inset-top,0px))}
       <a class="pol" href="#" data-cat="emote" style="--r:1.6deg;--tape:#ffd9ec"><div class="pic has" style="aspect-ratio:900/432"><img src="images/10-custom-emotes-minkstrex.jpg" alt="Custom emotes - Minkstrex (Animal emote set)" style="object-fit:contain;object-position:50% 50%"></div><h3>Custom emotes - Minkstrex</h3><span>Animal emote set</span></a>
       <a class="pol" href="#" data-cat="emote" style="--r:-1.6deg;--tape:#cfe6ff"><div class="pic has" style="aspect-ratio:900/473"><img src="images/11-custom-emotes-umi-vt.jpg" alt="Custom emotes - Umi Vt (Raid emotes)" style="object-fit:contain;object-position:50% 50%"></div><h3>Custom emotes - Umi Vt</h3><span>Raid emotes</span></a>
       <a class="pol" href="#" data-cat="emote" style="--r:1.6deg;--tape:#cfe6ff"><div class="pic has" style="aspect-ratio:632/625"><img src="images/12-custom-emote-mechastar.jpg" alt="Custom emote - MechaStar (Emote)" style="object-fit:contain;object-position:50% 50%"></div><h3>Custom emote - MechaStar</h3><span>Emote</span></a>
-      <a class="pol" href="#" data-cat="logo" style="--r:-1.6deg;--tape:#fff0c2"><div class="pic has" style="aspect-ratio:900/476"><img src="images/13-logo-design-elvenaa.jpg" alt="Logo design - Elvenaa (Animated logo)" style="object-fit:contain;object-position:50% 50%"></div><h3>Logo design - Elvenaa</h3><span>Animated logo</span></a>
-      <a class="pol" href="#" data-cat="logo" style="--r:1.6deg;--tape:#cfe6ff"><div class="pic has" style="aspect-ratio:751/705"><img src="images/14-logo-design-lilptownfunktv-s.jpg" alt="Logo design - LilPtownFunkTV's (Static logo)" style="object-fit:contain;object-position:50% 50%"></div><h3>Logo design - LilPtownFunkTV's</h3><span>Static logo</span></a>
-      <a class="pol" href="#" data-cat="logo" style="--r:-1.6deg;--tape:#ddd0ff"><div class="pic has" style="aspect-ratio:900/483"><img src="images/15-character-sheet-minkstrex.jpg" alt="Character sheet - Minkstrex (Character design)" style="object-fit:contain;object-position:50% 50%"></div><h3>Character sheet - Minkstrex</h3><span>Character design</span></a>
-      <a class="pol" href="#" data-cat="illus" style="--r:1.6deg;--tape:#ffd9ec"><div class="pic has" style="aspect-ratio:565/800"><img src="images/16-pfp-mabel.jpg" alt="PFP - Mabel (Illustration commission)" style="object-fit:cover;object-position:50% 20%"></div><h3>PFP - Mabel</h3><span>Illustration commission</span></a>
-      <a class="pol" href="#" data-cat="illus" style="--r:-1.6deg;--tape:#c9d3ff"><div class="pic has" style="aspect-ratio:565/800"><img src="images/17-nekoo.jpg" alt="Nekoo (Illustration commission)" style="object-fit:cover;object-position:50% 20%"></div><h3>Nekoo</h3><span>Illustration commission</span></a>
-      <a class="pol" href="#" data-cat="illus" style="--r:1.6deg;--tape:#cfe6ff"><div class="pic has" style="aspect-ratio:800/800"><img src="images/18-elvena.jpg" alt="Elvena (Profile picture)" style="object-fit:cover;object-position:50% 50%"></div><h3>Elvena</h3><span>Profile picture</span></a>
-      <a class="pol" href="#" data-cat="illus" style="--r:-1.6deg;--tape:#ffd9ec"><div class="pic has" style="aspect-ratio:800/800"><img src="images/19-skeb-headshot-umi-vt.jpg" alt="Skeb headshot - Umi Vt (Headshot commission)" style="object-fit:cover;object-position:50% 30%"></div><h3>Skeb headshot - Umi Vt</h3><span>Headshot commission</span></a>
-      <a class="pol" href="#" data-cat="sketch" style="--r:1.6deg;--tape:#cfe6ff"><div class="pic has" style="aspect-ratio:800/800"><img src="images/20-sketch-elvena.jpg" alt="Sketch - Elvena (Sketch)" style="object-fit:cover;object-position:50% 30%"></div><h3>Sketch - Elvena</h3><span>Sketch</span></a>
-      <a class="pol" href="#" data-cat="sketch" style="--r:-1.6deg;--tape:#ffd9ec"><div class="pic has" style="aspect-ratio:800/800"><img src="images/21-sketch-ellie.jpg" alt="Sketch - Ellie (Sketch)" style="object-fit:cover;object-position:50% 30%"></div><h3>Sketch - Ellie</h3><span>Sketch</span></a>
-      <a class="pol" href="#" data-cat="sketch" style="--r:1.6deg;--tape:#ddd0ff"><div class="pic has" style="aspect-ratio:800/800"><img src="images/22-sketch-umi-vt.jpg" alt="Sketch - Umi Vt (Sketch)" style="object-fit:cover;object-position:50% 30%"></div><h3>Sketch - Umi Vt</h3><span>Sketch</span></a>
-      <a class="pol" href="#" data-cat="sketch" style="--r:-1.6deg;--tape:#fff0c2"><div class="pic has" style="aspect-ratio:565/800"><img src="images/23-sketch-pfp-mabel.jpg" alt="Sketch - PFP Mabel (Sketch)" style="object-fit:cover;object-position:50% 30%"></div><h3>Sketch - PFP Mabel</h3><span>Sketch</span></a>
-      <a class="pol" href="#" data-cat="sketch" style="--r:1.6deg;--tape:#cfe6ff"><div class="pic has" style="aspect-ratio:565/800"><img src="images/24-sketch-neko.jpg" alt="Sketch - Neko (Sketch)" style="object-fit:cover;object-position:50% 30%"></div><h3>Sketch - Neko</h3><span>Sketch</span></a>
-      <a class="pol" href="#" data-cat="sketch" style="--r:-1.6deg;--tape:#ffd9ec"><div class="pic has" style="aspect-ratio:900/360"><img src="images/25-sketch-banner-nekoo.jpg" alt="Sketch - Banner Nekoo (Sketch)" style="object-fit:cover;object-position:50% 30%"></div><h3>Sketch - Banner Nekoo</h3><span>Sketch</span></a>
-      <a class="pol" href="#" data-cat="banner" style="--r:1.6deg;--tape:#fff0c2"><div class="pic has" style="aspect-ratio:900/300"><img src="images/26-eye-banner-arias.jpg" alt="Eye banner - Arias (Full project banner)" style="object-fit:cover;object-position:50% 50%"></div><h3>Eye banner - Arias</h3><span>Full project banner</span></a>
-      <a class="pol" href="#" data-cat="banner" style="--r:-1.6deg;--tape:#ffd9ec"><div class="pic has" style="aspect-ratio:900/300"><img src="images/27-eye-banner-khalil-akagi.jpg" alt="Eye banner - Khalil Akagi (Eye banner)" style="object-fit:cover;object-position:50% 50%"></div><h3>Eye banner - Khalil Akagi</h3><span>Eye banner</span></a>
-      <a class="pol" href="#" data-cat="banner" style="--r:1.6deg;--tape:#ddd0ff"><div class="pic has" style="aspect-ratio:900/599"><img src="images/28-stream-overlay-elvena.jpg" alt="Stream overlay - Elvena (Starting soon screen)" style="object-fit:cover;object-position:50% 50%"></div><h3>Stream overlay - Elvena</h3><span>Starting soon screen</span></a>
-      <a class="pol" href="#" data-cat="banner" style="--r:-1.6deg;--tape:#ddd0ff"><div class="pic has" style="aspect-ratio:560/315"><img src="images/29-animated-overlay-cerya.webp" alt="Animated overlay - Cerya (Animated overlay)" style="object-fit:cover;object-position:50% 50%"></div><h3>Animated overlay - Cerya</h3><span>Animated overlay</span></a>
-      <a class="pol" href="#" data-cat="banner" style="--r:1.6deg;--tape:#ffd9ec"><div class="pic has" style="aspect-ratio:900/360"><img src="images/30-banner-nekoo.jpg" alt="Banner - Nekoo (Commission banner)" style="object-fit:cover;object-position:50% 50%"></div><h3>Banner - Nekoo</h3><span>Commission banner</span></a>
+      <a class="pol" href="#" data-cat="emote" style="--r:-1.6deg;--tape:#ddd0ff"><div class="pic has" style="aspect-ratio:700/661"><img src="images/13-custom-emotes-kurovithenekoninja.jpg" alt="Custom emotes - KUROVItheNEKONINJA (Emote set)" style="object-fit:contain;object-position:50% 50%"></div><h3>Custom emotes - KUROVItheNEKONINJA</h3><span>Emote set</span></a>
+      <a class="pol" href="#" data-cat="emote" style="--r:1.6deg;--tape:#ffd9ec"><div class="pic has" style="aspect-ratio:700/384"><img src="images/14-sub-badges-kurovithenekoninja.jpg" alt="Sub badges - KUROVItheNEKONINJA (Sub badges)" style="object-fit:contain;object-position:50% 50%"></div><h3>Sub badges - KUROVItheNEKONINJA</h3><span>Sub badges</span></a>
+      <a class="pol" href="#" data-cat="logo" style="--r:-1.6deg;--tape:#fff0c2"><div class="pic has" style="aspect-ratio:900/476"><img src="images/15-logo-design-elvenaa.jpg" alt="Logo design - Elvenaa (Animated logo)" style="object-fit:contain;object-position:50% 50%"></div><h3>Logo design - Elvenaa</h3><span>Animated logo</span></a>
+      <a class="pol" href="#" data-cat="logo" style="--r:1.6deg;--tape:#cfe6ff"><div class="pic has" style="aspect-ratio:751/705"><img src="images/16-logo-design-lilptownfunktv-s.jpg" alt="Logo design - LilPtownFunkTV's (Static logo)" style="object-fit:contain;object-position:50% 50%"></div><h3>Logo design - LilPtownFunkTV's</h3><span>Static logo</span></a>
+      <a class="pol" href="#" data-cat="logo" style="--r:-1.6deg;--tape:#ffd9ec"><div class="pic has" style="aspect-ratio:720/644"><img src="images/17-logo-design-kurovithenekoninja.jpg" alt="Logo design - KUROVItheNEKONINJA (animated logo, poster frame)" style="object-fit:cover"><span class="playbadge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Sound</span><video class="vsrc" preload="none" hidden src="images/video-01-logo-kurovithenekoninja.mp4"></video></div><h3>Logo design - KUROVItheNEKONINJA</h3><span>Animated logo with sound</span></a>
+      <a class="pol" href="#" data-cat="logo" style="--r:1.6deg;--tape:#ddd0ff"><div class="pic has" style="aspect-ratio:900/483"><img src="images/18-character-sheet-minkstrex.jpg" alt="Character sheet - Minkstrex (Character design)" style="object-fit:contain;object-position:50% 50%"></div><h3>Character sheet - Minkstrex</h3><span>Character design</span></a>
+      <a class="pol" href="#" data-cat="illus" style="--r:-1.6deg;--tape:#ffd9ec"><div class="pic has" style="aspect-ratio:565/800"><img src="images/19-pfp-mabel.jpg" alt="PFP - Mabel (Illustration commission)" style="object-fit:cover;object-position:50% 20%"></div><h3>PFP - Mabel</h3><span>Illustration commission</span></a>
+      <a class="pol" href="#" data-cat="illus" style="--r:1.6deg;--tape:#c9d3ff"><div class="pic has" style="aspect-ratio:565/800"><img src="images/20-nekoo.jpg" alt="Nekoo (Illustration commission)" style="object-fit:cover;object-position:50% 20%"></div><h3>Nekoo</h3><span>Illustration commission</span></a>
+      <a class="pol" href="#" data-cat="illus" style="--r:-1.6deg;--tape:#cfe6ff"><div class="pic has" style="aspect-ratio:800/800"><img src="images/21-elvena.jpg" alt="Elvena (Profile picture)" style="object-fit:cover;object-position:50% 50%"></div><h3>Elvena</h3><span>Profile picture</span></a>
+      <a class="pol" href="#" data-cat="illus" style="--r:1.6deg;--tape:#ffd9ec"><div class="pic has" style="aspect-ratio:800/800"><img src="images/22-skeb-headshot-umi-vt.jpg" alt="Skeb headshot - Umi Vt (Headshot commission)" style="object-fit:cover;object-position:50% 30%"></div><h3>Skeb headshot - Umi Vt</h3><span>Headshot commission</span></a>
+      <a class="pol" href="#" data-cat="sketch" style="--r:-1.6deg;--tape:#cfe6ff"><div class="pic has" style="aspect-ratio:800/800"><img src="images/23-sketch-elvena.jpg" alt="Sketch - Elvena (Sketch)" style="object-fit:cover;object-position:50% 30%"></div><h3>Sketch - Elvena</h3><span>Sketch</span></a>
+      <a class="pol" href="#" data-cat="sketch" style="--r:1.6deg;--tape:#ffd9ec"><div class="pic has" style="aspect-ratio:800/800"><img src="images/24-sketch-ellie.jpg" alt="Sketch - Ellie (Sketch)" style="object-fit:cover;object-position:50% 30%"></div><h3>Sketch - Ellie</h3><span>Sketch</span></a>
+      <a class="pol" href="#" data-cat="sketch" style="--r:-1.6deg;--tape:#ddd0ff"><div class="pic has" style="aspect-ratio:800/800"><img src="images/25-sketch-umi-vt.jpg" alt="Sketch - Umi Vt (Sketch)" style="object-fit:cover;object-position:50% 30%"></div><h3>Sketch - Umi Vt</h3><span>Sketch</span></a>
+      <a class="pol" href="#" data-cat="sketch" style="--r:1.6deg;--tape:#fff0c2"><div class="pic has" style="aspect-ratio:565/800"><img src="images/26-sketch-pfp-mabel.jpg" alt="Sketch - PFP Mabel (Sketch)" style="object-fit:cover;object-position:50% 30%"></div><h3>Sketch - PFP Mabel</h3><span>Sketch</span></a>
+      <a class="pol" href="#" data-cat="sketch" style="--r:-1.6deg;--tape:#cfe6ff"><div class="pic has" style="aspect-ratio:565/800"><img src="images/27-sketch-neko.jpg" alt="Sketch - Neko (Sketch)" style="object-fit:cover;object-position:50% 30%"></div><h3>Sketch - Neko</h3><span>Sketch</span></a>
+      <a class="pol" href="#" data-cat="sketch" style="--r:1.6deg;--tape:#ffd9ec"><div class="pic has" style="aspect-ratio:900/360"><img src="images/28-sketch-banner-nekoo.jpg" alt="Sketch - Banner Nekoo (Sketch)" style="object-fit:cover;object-position:50% 30%"></div><h3>Sketch - Banner Nekoo</h3><span>Sketch</span></a>
+      <a class="pol" href="#" data-cat="banner" style="--r:-1.6deg;--tape:#fff0c2"><div class="pic has" style="aspect-ratio:900/300"><img src="images/29-eye-banner-arias.jpg" alt="Eye banner - Arias (Full project banner)" style="object-fit:cover;object-position:50% 50%"></div><h3>Eye banner - Arias</h3><span>Full project banner</span></a>
+      <a class="pol" href="#" data-cat="banner" style="--r:1.6deg;--tape:#ffd9ec"><div class="pic has" style="aspect-ratio:900/300"><img src="images/30-eye-banner-khalil-akagi.jpg" alt="Eye banner - Khalil Akagi (Eye banner)" style="object-fit:cover;object-position:50% 50%"></div><h3>Eye banner - Khalil Akagi</h3><span>Eye banner</span></a>
+      <a class="pol" href="#" data-cat="banner" style="--r:-1.6deg;--tape:#ddd0ff"><div class="pic has" style="aspect-ratio:900/599"><img src="images/31-stream-overlay-elvena.jpg" alt="Stream overlay - Elvena (Starting soon screen)" style="object-fit:cover;object-position:50% 50%"></div><h3>Stream overlay - Elvena</h3><span>Starting soon screen</span></a>
+      <a class="pol" href="#" data-cat="banner" style="--r:1.6deg;--tape:#ddd0ff"><div class="pic has" style="aspect-ratio:560/315"><img src="images/32-animated-overlay-cerya.webp" alt="Animated overlay - Cerya (Animated overlay)" style="object-fit:cover;object-position:50% 50%"></div><h3>Animated overlay - Cerya</h3><span>Animated overlay</span></a>
+      <a class="pol" href="#" data-cat="banner" style="--r:-1.6deg;--tape:#ddd0ff"><div class="pic has" style="aspect-ratio:560/315"><img src="images/33-stream-overlay-kurovithenekoninja.webp" alt="Stream overlay - KUROVItheNEKONINJA (Starting Soon scene, animated)" style="object-fit:cover"></div><h3>Stream overlay - KUROVItheNEKONINJA</h3><span>Starting Soon scene</span></a>
+      <a class="pol" href="#" data-cat="banner" style="--r:1.6deg;--tape:#cfe6ff"><div class="pic has" style="aspect-ratio:560/315"><img src="images/34-stream-overlay-kurovithenekoninja.webp" alt="Stream overlay - KUROVItheNEKONINJA (Just Chat scene, animated)" style="object-fit:cover"></div><h3>Stream overlay - KUROVItheNEKONINJA</h3><span>Just Chat scene</span></a>
+      <a class="pol" href="#" data-cat="banner" style="--r:-1.6deg;--tape:#ffd9ec"><div class="pic has" style="aspect-ratio:560/315"><img src="images/35-stream-overlay-kurovithenekoninja.webp" alt="Stream overlay - KUROVItheNEKONINJA (Be Right Back scene, animated)" style="object-fit:cover"></div><h3>Stream overlay - KUROVItheNEKONINJA</h3><span>Be Right Back scene</span></a>
+      <a class="pol" href="#" data-cat="banner" style="--r:1.6deg;--tape:#fff0c2"><div class="pic has" style="aspect-ratio:560/315"><img src="images/36-stream-overlay-kurovithenekoninja.webp" alt="Stream overlay - KUROVItheNEKONINJA (Stream Offline scene, animated)" style="object-fit:cover"></div><h3>Stream overlay - KUROVItheNEKONINJA</h3><span>Stream Offline scene</span></a>
+      <a class="pol" href="#" data-cat="banner" style="--r:-1.6deg;--tape:#ffd9ec"><div class="pic has" style="aspect-ratio:900/360"><img src="images/37-banner-nekoo.jpg" alt="Banner - Nekoo (Commission banner)" style="object-fit:cover;object-position:50% 50%"></div><h3>Banner - Nekoo</h3><span>Commission banner</span></a>
     </div>
   </section>
 
@@ -552,7 +564,7 @@ body{padding-top:calc(70px + env(safe-area-inset-top,0px))}
 <div id="lb" hidden role="dialog" aria-label="Image viewer">
   <button class="lb-btn lb-close" id="lbclose" aria-label="Close"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
   <button class="lb-btn lb-prev" id="lbprev" aria-label="Previous image"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
-  <figure class="lb-fig"><img alt=""><figcaption id="lbcap"></figcaption></figure>
+  <figure class="lb-fig"><img alt=""><video id="lbvid" controls playsinline hidden></video><figcaption id="lbcap"></figcaption></figure>
   <button class="lb-btn lb-next" id="lbnext" aria-label="Next image"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
 </div>
 <script>
@@ -694,7 +706,7 @@ body{padding-top:calc(70px + env(safe-area-inset-top,0px))}
 </script>
 <script>
 (function(){
-  var lb=document.getElementById("lb"),img=lb.querySelector("img"),cap=document.getElementById("lbcap"),
+  var lb=document.getElementById("lb"),img=lb.querySelector("img"),vid=document.getElementById("lbvid"),cap=document.getElementById("lbcap"),
       prev=document.getElementById("lbprev"),next=document.getElementById("lbnext"),closeB=document.getElementById("lbclose"),idx=0,list=[],x0=null;
   function order(p){return parseInt(p.style.getPropertyValue("--k"),10)||0}
   function visible(){
@@ -704,6 +716,14 @@ body{padding-top:calc(70px + env(safe-area-inset-top,0px))}
     idx=(i+list.length)%list.length;
     var p=list[idx],im=p.querySelector("img");
     img.src=im.src;img.alt=im.alt;
+    var vs=p.querySelector(".vsrc");
+    if(vs){
+      img.hidden=true;vid.hidden=false;
+      var vsrc=vs.getAttribute("src");
+      if(vid.getAttribute("src")!==vsrc)vid.setAttribute("src",vsrc);
+      try{vid.currentTime=0}catch(e){}
+      var pp=vid.play();if(pp&&pp.catch)pp.catch(function(){});
+    }else{vid.pause();vid.hidden=true;img.hidden=false}
     cap.textContent=p.querySelector("h3").textContent+"  ("+(idx+1)+" / "+list.length+")";
     img.style.animation="none";void img.offsetWidth;img.style.animation="";
     prev.hidden=next.hidden=list.length<2;
@@ -716,6 +736,7 @@ body{padding-top:calc(70px + env(safe-area-inset-top,0px))}
   next.addEventListener("click",function(e){e.stopPropagation();show(idx+1)});
   closeB.addEventListener("click",function(e){e.stopPropagation();lb.hidden=true});
   lb.addEventListener("click",function(e){if(e.target===lb)lb.hidden=true});
+  new MutationObserver(function(){if(lb.hidden)vid.pause()}).observe(lb,{attributes:true,attributeFilter:["hidden"]});
   document.addEventListener("keydown",function(e){
     if(lb.hidden)return;
     if(e.key==="ArrowLeft"){e.preventDefault();show(idx-1)}
@@ -734,10 +755,10 @@ body{padding-top:calc(70px + env(safe-area-inset-top,0px))}
 // kind "art" = illustration, emotes, etc. kind "anim" = animated work (mascot, stream package). kind "live2d" = Live2D model.
 // Tip: use an order code and a nickname or initials so clients stay private.
 (function(){
-  var TRACKER={updated:"Dec 4, 2026",projects:[
-    {code:"EL-001",client:"",type:"Stream package",kind:"anim",stage:3,eta:"Dec 15, 2026",note:"Animation in progress."},
+  var TRACKER={updated:"Dec 7, 2026",projects:[
+    {code:"EL-001",client:"",type:"Stream package",kind:"anim",stage:4,eta:"",note:"Delivered. Thank you!"},
     {code:"EL-002",client:"",type:"Illustration package",kind:"art",stage:3,eta:"Jan 5, 2027",note:"Coloring in progress."},
-    {code:"EL-003",client:"",type:"Mascot animation",kind:"anim",stage:3,eta:"Jan 25, 2027",note:"Animation in progress."}
+    {code:"EL-003",client:"",type:"Mascot animation",kind:"anim",stage:4,eta:"",note:"Delivered. Thank you!"}
   ]};
   var STAGES={art:["Queue","Sketch","Lineart","Color","Done"],anim:["Queue","Sketch","Color","Animation","Done"],live2d:["Queue","Illustration","Layers","Rigging","Done"]};
   var list=document.getElementById("trlist"),stats=document.getElementById("trstats"),q=document.getElementById("trq"),upd=document.getElementById("trupd");
